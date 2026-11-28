@@ -1,12 +1,14 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo_Black, Inter } from "next/font/google";
+import { Bricolage_Grotesque, Instrument_Serif, Inter_Tight } from "next/font/google";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CartProvider } from "@/lib/cart";
+import { Reveal } from "@/components/Reveal";
 import "./globals.css";
 
-const display = Archivo_Black({ weight: "400", subsets: ["latin"], variable: "--font-display" });
-const body = Inter({ subsets: ["latin"], variable: "--font-body" });
+const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-display", axes: ["opsz", "wdth"] });
+const serif = Instrument_Serif({ weight: "400", style: ["normal", "italic"], subsets: ["latin"], variable: "--font-serif" });
+const body = Inter_Tight({ subsets: ["latin"], variable: "--font-body" });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://preppereats.com";
 
@@ -26,17 +28,18 @@ export const metadata: Metadata = {
   },
 };
 
-export const viewport: Viewport = { themeColor: "#151515" };
+export const viewport: Viewport = { themeColor: "#0d0b12" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`}>
+    <html lang="en" className={`${display.variable} ${serif.variable} ${body.variable}`}>
       <body>
         <CartProvider>
           <a href="#main" className="skip">Skip to content</a>
           <Header />
           <main id="main">{children}</main>
           <Footer />
+          <Reveal />
         </CartProvider>
       </body>
     </html>

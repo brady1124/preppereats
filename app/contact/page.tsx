@@ -12,8 +12,8 @@ export default function Contact() {
     <>
       <section className="page-head">
         <div className="wrap">
-          <p className="eyebrow">Say hi</p>
-          <h1>Drop Us a Line</h1>
+          <p className="kicker kicker-light">Say Hi</p>
+          <h1>Drop Us <em>a Line</em></h1>
           <p className="lead">Custom orders, party favors, event bookings and wholesale are all welcome.</p>
         </div>
       </section>

@@ -14,15 +14,15 @@ export default function FindUs() {
     <>
       <section className="page-head">
         <div className="wrap">
-          <p className="eyebrow">We love NC</p>
-          <h1>Find Us Near You</h1>
+          <p className="kicker kicker-light">We Love NC</p>
+          <h1>Find Us <em>Near You</em></h1>
           <p className="lead">Pick up a bag at a local shop, or come see us at a festival and try a free sample.</p>
         </div>
       </section>
 
       <section className="section">
         <div className="wrap">
-          <h2>Local Shops</h2>
+          <h2 className="display">Local <em>Shops</em></h2>
           <p className="muted">These stores carry our bags. Stock changes, so give them a call before you drive over.</p>
           <div className="grid stores">
             {retailers.map((r) => (
@@ -46,7 +46,7 @@ export default function FindUs() {
       <section className="section tight">
         <div className="wrap events-grid">
           <div>
-            <h2>Festivals &amp; Markets</h2>
+            <h2 className="display">Festivals &amp; <em>Markets</em></h2>
             <ul className="event-list light">
               {events.map((e) => (
                 <li key={e.name}>

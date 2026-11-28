@@ -74,6 +74,7 @@ export const products: Product[] = [
     description: "Taffy puffs up into a marshmallow-like shape with a crisp shell and a melt-away center. Mixed flavors in every bag.",
     colors: ["#9b8cff", "#ff9bd2"],
     emoji: "🍬",
+    featured: true,
   },
   {
     slug: "caramel-chews",

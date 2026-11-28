@@ -12,8 +12,8 @@ export default function ShopPage() {
     <>
       <section className="page-head">
         <div className="wrap">
-          <p className="eyebrow">The shop</p>
-          <h1>Freeze-Dried Goods</h1>
+          <p className="kicker kicker-light">The Shop</p>
+          <h1>Freeze-Dried <em>Goods</em></h1>
           <p className="lead">Every bag is packed and sealed in our Eastern NC kitchen.</p>
           <nav className="chips" aria-label="Categories">
             {categories.map((c) => (
@@ -25,9 +25,9 @@ export default function ShopPage() {
       {categories.map((c) => (
         <section key={c.id} id={c.id} className="section tight">
           <div className="wrap">
-            <div className="section-head">
+            <div className="section-head" data-reveal>
               <div>
-                <h2>{c.label}</h2>
+                <h2 className="display">{c.label}</h2>
                 <p className="muted">{c.tagline}</p>
               </div>
             </div>

@@ -3,22 +3,25 @@ import { formatPrice, type Product } from "@/lib/products";
 import { AddToCart } from "./AddToCart";
 import { ProductArt } from "./ProductArt";
 
-export function ProductCard({ product }: { product: Product }) {
+export function ProductCard({ product, feature = false }: { product: Product; feature?: boolean }) {
   return (
-    <article className="product-card">
+    <article className={`product-card ${feature ? "feature" : ""}`} data-reveal>
       <Link href={`/shop/${product.slug}`} className="product-link">
         {product.badge && <span className="ribbon">{product.badge}</span>}
-        <ProductArt product={product} />
-        <div className="product-meta">
-          <h3>{product.name}</h3>
-          <p className="muted small">{product.blurb}</p>
-        </div>
+        <ProductArt product={product} large={feature} />
       </Link>
-      <div className="product-foot">
-        <span className="price">
-          {formatPrice(product.price)} <span className="muted small">/ {product.size}</span>
-        </span>
-        <AddToCart slug={product.slug} />
+      <div className="product-body">
+        <div className="product-meta">
+          <h3>
+            <Link href={`/shop/${product.slug}`}>{product.name}</Link>
+          </h3>
+          <span className="price">{formatPrice(product.price)}</span>
+        </div>
+        <p className="product-blurb">{product.blurb}</p>
+        <div className="product-foot">
+          <span className="size">{product.size}</span>
+          <AddToCart slug={product.slug} />
+        </div>
       </div>
     </article>
   );

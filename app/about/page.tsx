@@ -15,8 +15,8 @@ export default function About() {
     <>
       <section className="page-head">
         <div className="wrap">
-          <p className="eyebrow">Our story</p>
-          <h1>From a Festival Tent to a Full Kitchen</h1>
+          <p className="kicker kicker-light">Our Story</p>
+          <h1>From a Festival Tent to a <em>Full Kitchen</em></h1>
         </div>
       </section>
       <section className="section">
