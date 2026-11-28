@@ -13,7 +13,7 @@ export default function ShopPage() {
       <section className="page-head">
         <div className="wrap">
           <p className="eyebrow">The shop</p>
-          <h1>Freeze-dried goods</h1>
+          <h1>Freeze-Dried Goods</h1>
           <p className="lead">Every bag is packed and sealed in our Eastern NC kitchen.</p>
           <nav className="chips" aria-label="Categories">
             {categories.map((c) => (

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Archivo_Black, Inter } from "next/font/google";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -25,6 +25,8 @@ export const metadata: Metadata = {
     description: "Small-batch freeze-dried candy and treats, made in Eastern NC.",
   },
 };
+
+export const viewport: Viewport = { themeColor: "#151515" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

@@ -21,9 +21,9 @@ export type Product = {
 };
 
 export const categories: { id: Category; label: string; tagline: string }[] = [
-  { id: "candy", label: "Freeze-dried candy", tagline: "Your favorites, puffed up and extra crunchy." },
+  { id: "candy", label: "Freeze-Dried Candy", tagline: "Your favorites, puffed up and extra crunchy." },
   { id: "seasonal", label: "Seasonal", tagline: "Small batches for the holidays and festival season." },
-  { id: "pantry", label: "Prepper pantry", tagline: "Freeze-dried fruit and snacks that keep for the long haul." },
+  { id: "pantry", label: "Prepper Pantry", tagline: "Freeze-dried fruit and snacks that keep for the long haul." },
 ];
 
 export const products: Product[] = [

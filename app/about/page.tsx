@@ -16,7 +16,7 @@ export default function About() {
       <section className="page-head">
         <div className="wrap">
           <p className="eyebrow">Our story</p>
-          <h1>From a festival tent to a full kitchen</h1>
+          <h1>From a Festival Tent to a Full Kitchen</h1>
         </div>
       </section>
       <section className="section">
@@ -39,8 +39,8 @@ export default function About() {
               in North Carolina.
             </p>
             <div className="hero-ctas">
-              <Link href="/shop" className="btn btn-candy">Shop the candy</Link>
-              <Link href="/find-us" className="btn btn-outline">See where we&apos;ll be</Link>
+              <Link href="/shop" className="btn btn-candy">Shop the Candy</Link>
+              <Link href="/find-us" className="btn btn-outline">See Where We&apos;ll Be</Link>
             </div>
           </div>
           <div className="story-photos">

@@ -7,7 +7,7 @@ export default function CartPage() {
   return (
     <section className="section">
       <div className="wrap narrow">
-        <h1>Your cart</h1>
+        <h1>Your Cart</h1>
         <CartView />
       </div>
     </section>

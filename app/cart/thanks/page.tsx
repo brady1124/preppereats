@@ -10,11 +10,11 @@ export default function Thanks() {
       <div className="wrap narrow center">
         <ClearCart />
         <p className="big-emoji" aria-hidden>🎉</p>
-        <h1>Thanks for your order!</h1>
+        <h1>Thanks for Your Order!</h1>
         <p className="lead dark-lead">
           Square will email your receipt. We&apos;ll pack your bags and send tracking as soon as they ship.
         </p>
-        <Link href="/shop" className="btn btn-candy">Keep shopping</Link>
+        <Link href="/shop" className="btn btn-candy">Keep Shopping</Link>
       </div>
     </section>
   );

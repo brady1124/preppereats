@@ -27,8 +27,8 @@ export default function Home() {
             loud when you bite it. Made in our own commercial kitchen and sold at festivals all over North Carolina.
           </p>
           <div className="hero-ctas">
-            <Link href="/shop" className="btn btn-candy btn-lg">Shop the candy</Link>
-            <Link href="/find-us" className="btn btn-ghost btn-lg">Find us near you</Link>
+            <Link href="/shop" className="btn btn-candy btn-lg">Shop the Candy</Link>
+            <Link href="/find-us" className="btn btn-ghost btn-lg">Find Us Near You</Link>
           </div>
         </div>
       </section>
@@ -47,9 +47,9 @@ export default function Home() {
           <div className="section-head">
             <div>
               <p className="eyebrow dark">Fan favorites</p>
-              <h2>Grab a bag</h2>
+              <h2>Grab a Bag</h2>
             </div>
-            <Link href="/shop" className="link-arrow">See everything →</Link>
+            <Link href="/shop" className="link-arrow">See Everything →</Link>
           </div>
           <div className="grid products">
             {featured.map((p) => (
@@ -66,7 +66,7 @@ export default function Home() {
           </div>
           <div>
             <p className="eyebrow dark">How it works</p>
-            <h2>What freeze drying does to candy</h2>
+            <h2>What Freeze Drying Does to Candy</h2>
             <ol className="steps">
               <li><strong>Freeze.</strong> Candy goes into the freeze dryer and gets cold. Really cold.</li>
               <li><strong>Vacuum.</strong> The pressure drops and the moisture leaves as vapor, so the candy puffs up.</li>
@@ -84,7 +84,7 @@ export default function Home() {
         <div className="wrap find-grid">
           <div>
             <p className="eyebrow">Buy local</p>
-            <h2>Pick some up in town</h2>
+            <h2>Pick Some Up in Town</h2>
             <p className="lead small-lead">Our bags are on the shelf at these Eastern NC shops.</p>
             <ul className="retailers">
               {retailers.map((r) => (
@@ -97,7 +97,7 @@ export default function Home() {
           </div>
           <div>
             <p className="eyebrow">On the road</p>
-            <h2>Festival season</h2>
+            <h2>Festival Season</h2>
             <ul className="event-list">
               {events.map((e) => (
                 <li key={e.name}>
@@ -109,7 +109,7 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <Link href="/find-us" className="btn btn-ghost">All stores &amp; events</Link>
+            <Link href="/find-us" className="btn btn-ghost">All Stores &amp; Events</Link>
           </div>
         </div>
       </section>
@@ -117,7 +117,7 @@ export default function Home() {
       <section className="section">
         <div className="wrap signup">
           <div>
-            <h2>Be first for new flavors</h2>
+            <h2>Be First for New Flavors</h2>
             <p className="muted">One email when a new batch drops or we&apos;re headed to a festival near you.</p>
           </div>
           <Newsletter />

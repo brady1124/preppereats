@@ -26,7 +26,7 @@ export function AddToCart({ slug, withQty = false }: { slug: string; withQty?: b
           setTimeout(() => setAdded(false), 1400);
         }}
       >
-        {added ? "Added ✓" : "Add to cart"}
+        <span aria-live="polite">{added ? "Added ✓" : "Add to Cart"}</span>
       </button>
     </div>
   );

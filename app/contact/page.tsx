@@ -13,7 +13,7 @@ export default function Contact() {
       <section className="page-head">
         <div className="wrap">
           <p className="eyebrow">Say hi</p>
-          <h1>Drop us a line</h1>
+          <h1>Drop Us a Line</h1>
           <p className="lead">Custom orders, party favors, event bookings and wholesale are all welcome.</p>
         </div>
       </section>
@@ -21,7 +21,7 @@ export default function Contact() {
         <div className="wrap contact-grid">
           <ContactForm />
           <aside className="contact-side">
-            <h2>Other ways to reach us</h2>
+            <h2>Other Ways to Reach Us</h2>
             <p>The fastest way is a message on Facebook.</p>
             <ul className="plain">
               <li><a href={social.facebook} target="_blank" rel="noreferrer">Facebook → PrepperEats</a></li>

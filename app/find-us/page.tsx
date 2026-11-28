@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { img } from "@/lib/images";
 import { events, retailers, social } from "@/lib/places";
 
@@ -14,14 +15,14 @@ export default function FindUs() {
       <section className="page-head">
         <div className="wrap">
           <p className="eyebrow">We love NC</p>
-          <h1>Find us near you</h1>
+          <h1>Find Us Near You</h1>
           <p className="lead">Pick up a bag at a local shop, or come see us at a festival and try a free sample.</p>
         </div>
       </section>
 
       <section className="section">
         <div className="wrap">
-          <h2>Local shops</h2>
+          <h2>Local Shops</h2>
           <p className="muted">These stores carry our bags. Stock changes, so give them a call before you drive over.</p>
           <div className="grid stores">
             {retailers.map((r) => (
@@ -45,7 +46,7 @@ export default function FindUs() {
       <section className="section tight">
         <div className="wrap events-grid">
           <div>
-            <h2>Festivals &amp; markets</h2>
+            <h2>Festivals &amp; Markets</h2>
             <ul className="event-list light">
               {events.map((e) => (
                 <li key={e.name}>
@@ -71,10 +72,10 @@ export default function FindUs() {
         <div className="wrap">
           <div className="callout">
             <div>
-              <h2>Own a shop?</h2>
+              <h2>Own a Shop?</h2>
               <p>We supply boutiques, hardware stores and markets across Eastern NC. Ask us about wholesale.</p>
             </div>
-            <a href="/contact?topic=wholesale" className="btn btn-candy">Talk wholesale</a>
+            <Link href="/contact?topic=wholesale" className="btn btn-candy">Talk Wholesale</Link>
           </div>
         </div>
       </section>

@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="wrap footer-grid">
         <div>
-          <p className="footer-brand">
+          <p className="footer-brand" translate="no">
             Prepper<span>Eats</span>
           </p>
           <p className="muted">
@@ -16,7 +16,7 @@ export function Footer() {
           <p className="badge-nc">Proud member of Got to Be NC</p>
         </div>
         <div>
-          <h3>Visit</h3>
+          <h2 className="footer-h">Visit</h2>
           <ul className="plain">
             <li><Link href="/shop">Shop online</Link></li>
             <li><Link href="/find-us">Stores &amp; events</Link></li>
@@ -25,7 +25,7 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <h3>Follow along</h3>
+          <h2 className="footer-h">Follow Along</h2>
           <ul className="plain">
             <li><a href={social.facebook} target="_blank" rel="noreferrer">Facebook</a></li>
             <li><a href={social.instagram} target="_blank" rel="noreferrer">Instagram</a></li>
@@ -33,7 +33,7 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <h3>Get the drop</h3>
+          <h2 className="footer-h">Get the Drop</h2>
           <p className="muted small">New flavors and where we&apos;ll be next.</p>
           <Newsletter compact />
         </div>

@@ -49,7 +49,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       {more.length > 0 && (
         <section className="section tight">
           <div className="wrap">
-            <h2>You might also like</h2>
+            <h2>You Might Also Like</h2>
             <div className="grid products">
               {more.map((p) => (
                 <ProductCard key={p.slug} product={p} />
